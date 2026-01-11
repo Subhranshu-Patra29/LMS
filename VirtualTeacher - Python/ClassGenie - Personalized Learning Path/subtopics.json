@@ -1,0 +1,147 @@
+{
+  "Physics": {
+    "Units, Dimensions and Measurements": [
+      "Measurement and Units", 
+      "Rule of SI Units", 
+      "Errors and Significant Figures", 
+      "Dimensions and Dimensional Formula", 
+      "Applications of Dimensional Analysis"
+    ],
+    "Kinematics": [
+        "Motion in a Straight Line - 1D Kinematics",
+        "Calculus in Kinematics",
+        "Vectors and Operations",
+        "Vector Products",
+        "Projectile Motion",
+        "Circular Motion"    
+    ],
+    "Laws of Motion": [
+        "Newton's Laws of Motion and Momentum",
+        "Force Analysis and Free Body Diagrams",
+        "Friction",
+        "Angular Displacement, velocity, acceleration",
+        "Centripetal and Centrifugal Force",
+        "Applications and Real World Problems"
+    ],
+    "Work, Energy and Power": [
+        "Work",
+        "Kinetic and Potential Energy",
+        "Conservation of Energy",
+        "Power",
+        "Collisions"
+    ],
+    "System of Particles and Rigid Body": [
+        "Centre of Mass",
+        "Torque and Angular Momentum",
+        "Equilibrium of Rigid Bodies",
+        "Moment of Inertia and Radius of Gyration",
+        "Parallel Axis & Perpendicular Axis Theorem"
+    ],
+    "Gravitation": [
+        "Newton’s Law of Gravitation & Kepler’s Laws",
+        "Acceleration Due to Gravity (g)",
+        "Gravitational Potential & Potential Energy",
+        "Escape & Orbital Velocities",
+        "Satellites & Applications"
+    ],
+    "Properties of Bulk Matter": [
+        "Mechanical Properties of Solids (Elasticity)",
+        "Young’s modulus (Y), Bulk modulus (K), Shear modulus (G)",
+        "Poisson’s ratio, Elastic energy & strain energy in stretched wire",
+        "Fluid Pressure & Pascal’s Law",
+        "Buoyancy: Archimedes’ principle",
+        "Equation of continuity, Bernoulli’s theorem",
+        "Viscosity & Stoke’s Law",
+        "Critical velocity & Reynolds number",
+        "Surface Tension & Capillarity"
+    ],
+    "Heat and Thermodynamics": [
+        "Thermal Properties of Matter",
+        "Radiation Laws",
+        "Zeroth & First Law of Thermodynamics",
+        "Isothermal & Adiabatic Processes",
+        "Second Law & Heat Engines"
+    ],
+    "Behaviour of Perfect Gases and Kinetic Theory of Gases": [
+        "Kinetic Theory Expression for Pressure",
+        "Equation of State & Pressure of a Gas",
+        "Kinetic Interpretation of Temperature",
+        "Root Mean Square (RMS) Speed",
+        "Degrees of Freedom & Equipartition of Energy",
+        "Work in compressing gas, Mean free path"
+    ],
+    "Oscillation and Waves": [
+        "Simple Harmonic Motion (SHM)",
+        "Energy in SHM",
+        "Wave Motion",
+        "Superposition, Beats, and Standing Waves",
+        "Vibrations in Strings and Air Columns"
+    ],
+    "Electrostatics": [
+        "Electric Charges and Coulomb’s Law",
+        "Electric Field, Lines of Force, and Dipole",
+        "Gauss’s Law and Applications",
+        "Electrostatic Potential and Energy",
+        "Capacitance and Dielectrics"
+    ],
+    "Current Electricity": [
+        "Mechanism of Current in Conductors",
+        "Ohm’s Law and V-I Characteristics",
+        "Electrical Power & Energy",
+        "Cells, EMF, and Internal Resistance",
+        "Kirchhoff’s Laws",
+        "Wheatsone Bridge, Metre Bridge, Potentiometer"
+    ],
+    "Magnetic Effects of Current and Magnetism": [
+        "Magnetic Field & Laws",
+        "Force on Charges & Currents",
+        "Current Loop as Magnetic Dipole",
+        "Magnetism & Magnetic Materials",
+        "Applications & Graphs - BH Curve"
+    ],
+    "Electromagnetic Induction and Alternating Current": [
+        "Faraday’s Laws of EMI",
+        "Eddy Currents",
+        "Self & Mutual Induction",
+        "Transformer",
+        "AC Basics & AC Circuits",
+        "Power in AC",
+        "LC Oscillations",
+        "AC Generator"
+    ],
+    "Electromagnetic Waves": [
+        "Displacement Current & Electromagnetic Waves",
+        "Electromagnetic Spectrum"
+    ],
+    "Optics": [
+        "Reflection by Spherical Mirrors",
+        "Refraction of Light",
+        "Refraction at Spherical Surface",
+        "Lens Formula & Lens Maker’s Formula",
+        "Prism & Dispersion",
+        "Optical Instruments",
+        "Optical Instruments",
+        "Interference of Light - Young’s Double Slit Experiment",
+        "Single Slit Fraunhofer Diffraction"
+    ],
+    "Dual Nature of Radiation and Matter": [
+        "Photoelectric Effect",
+        "Matter Waves (de Broglie Hypothesis)",
+        "Davisson-Germer Experiment"
+    ],
+    "Atoms and Nuclei": [
+        "Rutherford’s Alpha-Scattering Experiment & Nuclear Model",
+        "Bohr’s Model of Hydrogen Atom",
+        "Composition and Size of Nucleus",
+        "Nuclear Reactions",
+        "Mass-Energy Equivalence"
+    ],
+    "Electronic Devices": [
+        "Energy Bands in Solids",
+        "Charge Carriers in Semiconductors",
+        "p-n Junction & Diode",
+        "Diode Applications",
+        "Basic Circuits & Functions"
+    ]
+  }
+}

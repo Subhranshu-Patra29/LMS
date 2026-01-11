@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.env
+scholarshelf_chunks.json
+uploaded_files.json
+*.db
+.DS_Store

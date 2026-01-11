@@ -1,0 +1,78 @@
+/* .main {
+    background-color: #0c0c0c;
+    color: #f0f0f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.question-box {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+*/
+
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+.stRadio>div {
+    background-color: transparent !important;
+}
+
+.stButton>button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 20px;
+}
+
+.stButton>button:hover {
+    background-color: #45a049;
+}
+
+body {
+    background-color: #0f1117;
+    color: #f5f5f5;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #00d4ff;
+}
+
+.divider {
+    border-top: 2px solid #555;
+    margin: 10px 0 30px 0;
+}
+
+.question {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #ffffff;
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.question-divider {
+    border-top: 1px dashed #444;
+    margin: 12px 0;
+}
+
+/* Float start button to top right */
+button[kind="primary"] {
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    z-index: 100;
+}

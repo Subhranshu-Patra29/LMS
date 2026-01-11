@@ -1,0 +1,6 @@
+1. Create a python virtal environment - python -m venv venv
+2. Install python dependancies using the command - pip install -r requirements.txt
+3. Open the folder - VirtualTeacher - Python specifically in VS Code
+4. Open terminal and switch to command prompt (not powershell)
+5. Check if the virtual environment is activated or not. If not activate it.
+6. Run the launcher application using python run command - python launcher.py

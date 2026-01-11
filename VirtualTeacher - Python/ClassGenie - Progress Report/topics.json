@@ -1,0 +1,31 @@
+{
+"physics": 
+    ["Units, Dimensions and Measurements", "Kinematics", "Laws of Motion",
+     "Work, Energy and Power", "System of Particles and Rigid Body", 
+     "Gravitation", "Properties of Bulk Matter", "Heat and Thermodynamics", 
+     "Behaviour of Perfect Gases", "Kinetic Theory of Gases",
+     "Oscillation and Waves", "Electrostatics", "Current Electricity",
+     "Magnetic Effects of Current and Magnetism", "Electromagnetic Induction and Alternating Current",
+     "Electromagnetic Waves", "Optics", "Dual Nature of Radiation and Matter",
+     "Atoms and Nuclei", "Electronic Devices", "Physics Misc."],
+ 
+"chemistry": 
+    ["Structure of Atom", "Periodic Table - s and p Block Elements", "Chemical Bonding",
+     "Molecular Structure", "Chemical Thermodynamics", "Equilibrium", "Redox Reactions",
+     "Organic Chemistry : Basic Principles", "Hydrocarbons",
+     "Solutions", "Electrochemistry", "Chemical Kinetics", 
+     "d and f Block Elements", "Coordination Compounds", "Haloalkanes and Haloarenes", 
+     "Alcohols, Phenols and Ethers", "Aldehydes, Ketones and Carboxylic Acids", "Amines", 
+     "Biomolecules", "Chem Misc."],
+
+"mathematics":
+    ["Sets and Functions", "Coordinate Geometry", "Conic Section", "Mathematical Reasoning",
+     "Correlation Analysis", "Index Numbers and Moving Averages",
+     "Relations and Functions", "Algebra", "Calculus", "Probability",
+     "Vectors", "3D Geometry", "Application of Integrals", "Application of Calculus",
+     "Linear Regression", "Linear Programming", "Maths Misc."],
+
+"biology":
+    ["Reproduction", "Genetics and Evolution", "Biology and Human Welfare",
+     "Biotechnology and its Applications", "Ecology and Environment"]
+}

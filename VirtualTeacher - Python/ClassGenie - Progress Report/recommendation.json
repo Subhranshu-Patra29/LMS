@@ -1,0 +1,322 @@
+{
+  "physics": {
+    "Units, Dimensions and Measurements": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Fundamentals of Physics - Halliday, Resnick & Walker",
+      "NCERT Physics Class XI"
+    ],
+    "Kinematics": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Problems in General Physics - I.E. Irodov",
+      "Understanding Physics: Mechanics Vol. 1 - D.C. Pandey"
+    ],
+    "Laws of Motion": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Problems in Physics - S.S. Krotov",
+      "Understanding Physics: Mechanics Vol. 1 - D.C. Pandey"
+    ],
+    "Work, Energy and Power": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Problems in General Physics - I.E. Irodov",
+      "NCERT Physics Class XI"
+    ],
+    "System of Particles and Rigid Body": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Problems in Physics - S.S. Krotov",
+      "Understanding Physics: Mechanics Vol. 2 - D.C. Pandey"
+    ],
+    "Gravitation": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "NCERT Physics Class XI",
+      "Fundamentals of Physics - Halliday, Resnick & Walker"
+    ],
+    "Properties of Bulk Matter": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "NCERT Physics Class XI",
+      "Understanding Physics: Waves & Thermodynamics - D.C. Pandey"
+    ],
+    "Heat and Thermodynamics": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "Fundamentals of Physics - Halliday, Resnick & Walker",
+      "Understanding Physics: Waves & Thermodynamics - D.C. Pandey"
+    ],
+    "Behaviour of Perfect Gases": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "NCERT Physics Class XI",
+      "Fundamentals of Physics - Halliday, Resnick & Walker"
+    ],
+    "Kinetic Theory of Gases": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "NCERT Physics Class XI",
+      "Understanding Physics: Waves & Thermodynamics - D.C. Pandey"
+    ],
+    "Oscillation and Waves": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Problems in Physics - S.S. Krotov",
+      "Understanding Physics: Waves & Thermodynamics - D.C. Pandey"
+    ],
+    "Electrostatics": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Understanding Physics: Electricity & Magnetism - D.C. Pandey",
+      "Problems in General Physics - I.E. Irodov"
+    ],
+    "Current Electricity": [
+      "Concepts of Physics Vol. 1 - H.C. Verma",
+      "Objective Physics Vol. 1 - D.C. Pandey",
+      "Problems in General Physics - I.E. Irodov"
+    ],
+    "Magnetic Effects of Current and Magnetism": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "Fundamentals of Physics - Halliday, Resnick & Walker",
+      "Problems in Physics - S.S. Krotov"
+    ],
+    "Electromagnetic Induction and Alternating Current": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "Understanding Physics: Electricity & Magnetism - D.C. Pandey",
+      "Problems in General Physics - I.E. Irodov"
+    ],
+    "Electromagnetic Waves": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "Fundamentals of Physics - Halliday, Resnick & Walker",
+      "NCERT Physics Class XII"
+    ],
+    "Optics": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "Understanding Physics: Optics & Modern Physics - D.C. Pandey",
+      "Problems in Physics - S.S. Krotov"
+    ],
+    "Dual Nature of Radiation and Matter": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "NCERT Physics Class XII",
+      "Understanding Physics: Optics & Modern Physics - D.C. Pandey"
+    ],
+    "Atoms and Nuclei": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "Fundamentals of Physics - Halliday, Resnick & Walker",
+      "NCERT Physics Class XII"
+    ],
+    "Electronic Devices": [
+      "Concepts of Physics Vol. 2 - H.C. Verma",
+      "NCERT Physics Class XII",
+      "Understanding Physics: Optics & Modern Physics - D.C. Pandey"
+    ],
+    "Physics Misc.": [
+      "Problems in General Physics - I.E. Irodov",
+      "Problems in Physics - S.S. Krotov",
+      "Understanding Physics Series - D.C. Pandey",
+      "NCERT Exemplar Physics"
+    ]
+  },
+  "chemistry": {
+    "Structure of Atom": [
+      "Physical Chemistry - O.P. Tandon",
+      "NCERT Chemistry Class XI",
+      "Numerical Chemistry - P. Bahadur"
+    ],
+    "Periodic Table - s and p Block Elements": [
+      "Concise Inorganic Chemistry - J.D. Lee",
+      "NCERT Chemistry Class XI",
+      "Inorganic Chemistry - O.P. Tandon"
+    ],
+    "Chemical Bonding": [
+      "NCERT Chemistry Class XI",
+      "Concise Inorganic Chemistry - J.D. Lee",
+      "Inorganic Chemistry - O.P. Tandon"
+    ],
+    "Molecular Structure": [
+      "NCERT Chemistry Class XI",
+      "Physical Chemistry - O.P. Tandon",
+      "Numerical Chemistry - P. Bahadur"
+    ],
+    "Chemical Thermodynamics": [
+      "NCERT Chemistry Class XI",
+      "Physical Chemistry - O.P. Tandon",
+      "Numerical Chemistry - P. Bahadur"
+    ],
+    "Equilibrium": [
+      "Physical Chemistry - O.P. Tandon",
+      "Modern Approach to Chemical Calculations - R.C. Mukherjee",
+      "Problems in Physical Chemistry - Narendra Awasthi"
+    ],
+    "Redox Reactions": [
+      "NCERT Chemistry Class XI",
+      "Physical Chemistry - O.P. Tandon",
+      "Numerical Chemistry - P. Bahadur"
+    ],
+    "Organic Chemistry : Basic Principles": [
+      "Organic Chemistry - Morrison & Boyd",
+      "NCERT Chemistry Class XI",
+      "Organic Chemistry - O.P. Tandon"
+    ],
+    "Hydrocarbons": [
+      "Organic Chemistry - Morrison & Boyd",
+      "Advanced Problems in Organic Chemistry - Himanshu Pandey",
+      "NCERT Chemistry Class XI"
+    ],
+    "Solutions": [
+      "Physical Chemistry - O.P. Tandon",
+      "Numerical Chemistry - P. Bahadur",
+      "Modern Approach to Chemical Calculations - R.C. Mukherjee"
+    ],
+    "Electrochemistry": [
+      "Physical Chemistry - O.P. Tandon",
+      "Numerical Chemistry - P. Bahadur",
+      "Problems in Physical Chemistry - Narendra Awasthi"
+    ],
+    "Chemical Kinetics": [
+      "Physical Chemistry - O.P. Tandon",
+      "Numerical Chemistry - P. Bahadur",
+      "Problems in Physical Chemistry - Narendra Awasthi"
+    ],
+    "d and f Block Elements": [
+      "Concise Inorganic Chemistry - J.D. Lee",
+      "NCERT Chemistry Class XII",
+      "Problems in Inorganic Chemistry - V.K. Jaiswal"
+    ],
+    "Coordination Compounds": [
+      "Concise Inorganic Chemistry - J.D. Lee",
+      "NCERT Chemistry Class XII",
+      "Problems in Inorganic Chemistry - V.K. Jaiswal"
+    ],
+    "Haloalkanes and Haloarenes": [
+      "Organic Chemistry - Morrison & Boyd",
+      "Advanced Problems in Organic Chemistry - Himanshu Pandey",
+      "NCERT Chemistry Class XII"
+    ],
+    "Alcohols, Phenols and Ethers": [
+      "Organic Chemistry - Morrison & Boyd",
+      "Organic Chemistry - O.P. Tandon",
+      "NCERT Chemistry Class XII"
+    ],
+    "Aldehydes, Ketones and Carboxylic Acids": [
+      "Organic Chemistry - Morrison & Boyd",
+      "Advanced Problems in Organic Chemistry - Himanshu Pandey",
+      "NCERT Chemistry Class XII"
+    ],
+    "Amines": [
+      "Organic Chemistry - Morrison & Boyd",
+      "Organic Chemistry - O.P. Tandon",
+      "NCERT Chemistry Class XII"
+    ],
+    "Biomolecules": [
+      "Organic Chemistry - Morrison & Boyd",
+      "NCERT Chemistry Class XII",
+      "Organic Chemistry - O.P. Tandon"
+    ],
+    "Chem Misc.": [
+      "NCERT Chemistry Class XI & XII",
+      "Modern Approach to Chemical Calculations - R.C. Mukherjee",
+      "Problems in Physical Chemistry - Narendra Awasthi",
+      "Advanced Problems in Organic Chemistry - Himanshu Pandey"
+    ]
+  },
+  "mathematics": {
+    "Sets and Functions": [
+      "NCERT Mathematics Class XI",
+      "IIT Mathematics - M.L. Khanna",
+      "Skills in Mathematics: Algebra - Arihant (S.K. Goyal)"
+    ],
+    "Coordinate Geometry": [
+      "Coordinate Geometry - S.L. Loney",
+      "IIT Mathematics - M.L. Khanna",
+      "Skills in Mathematics: Coordinate Geometry - Amit M Agarwal"
+    ],
+    "Conic Section": [
+      "Coordinate Geometry - S.L. Loney",
+      "Skills in Mathematics: Coordinate Geometry - Amit M Agarwal",
+      "IIT Mathematics - M.L. Khanna"
+    ],
+    "Mathematical Reasoning": [
+      "NCERT Mathematics Class XI",
+      "Skills in Mathematics: Algebra - Arihant (S.K. Goyal)"
+    ],
+    "Correlation Analysis": [
+      "Statistics for Engineers - Richard De Veaux",
+      "NCERT Mathematics Class XII"
+    ],
+    "Index Numbers and Moving Averages": [
+      "Business Statistics - R.S. Bhardwaj",
+      "NCERT Mathematics Class XII"
+    ],
+    "Relations and Functions": [
+      "NCERT Mathematics Class XI",
+      "Skills in Mathematics: Algebra - Arihant (S.K. Goyal)",
+      "IIT Mathematics - M.L. Khanna"
+    ],
+    "Algebra": [
+      "Higher Algebra - Hall & Knight",
+      "Skills in Mathematics: Algebra - Arihant (S.K. Goyal)",
+      "Problems in Algebra - Vikas Gupta & Pankaj Joshi"
+    ],
+    "Calculus": [
+      "Problems in Calculus of One Variable - I.A. Maron",
+      "Integral Calculus - Amit M Agarwal",
+      "Differential Calculus - Amit M Agarwal"
+    ],
+    "Probability": [
+      "Introduction to Probability - William Feller",
+      "Skills in Mathematics: Probability - Arihant",
+      "NCERT Mathematics Class XII"
+    ],
+    "Vectors": [
+      "NCERT Mathematics Class XII",
+      "Skills in Mathematics: Vectors & 3D Geometry - Arihant",
+      "IIT Mathematics - M.L. Khanna"
+    ],
+    "3D Geometry": [
+      "NCERT Mathematics Class XII",
+      "Skills in Mathematics: Vectors & 3D Geometry - Arihant",
+      "IIT Mathematics - M.L. Khanna"
+    ],
+    "Application of Integrals": [
+      "Problems in Calculus of One Variable - I.A. Maron",
+      "Integral Calculus - Amit M Agarwal",
+      "NCERT Mathematics Class XII"
+    ],
+    "Application of Calculus": [
+      "Differential Calculus - Amit M Agarwal",
+      "Problems in Calculus of One Variable - I.A. Maron",
+      "NCERT Mathematics Class XII"
+    ],
+    "Linear Regression": [
+      "Statistics for Business and Economics - Paul Newbold",
+      "NCERT Mathematics Class XII"
+    ],
+    "Linear Programming": [
+      "NCERT Mathematics Class XII",
+      "Skills in Mathematics: Linear Programming - Arihant"
+    ],
+    "Maths Misc.": [
+      "NCERT Mathematics Class XI & XII",
+      "IIT Mathematics - M.L. Khanna",
+      "Problems in Mathematics - Vikas Gupta & Pankaj Joshi"
+    ]
+  },
+  "biology": {
+    "Reproduction": [
+      "NCERT Biology Class XII",
+      "Trueman’s Elementary Biology Vol. 2",
+      "Biology at Your Fingertips - MTG"
+    ],
+    "Genetics and Evolution": [
+      "NCERT Biology Class XII",
+      "Trueman’s Elementary Biology Vol. 1 & 2",
+      "Biology at Your Fingertips - MTG"
+    ],
+    "Biology and Human Welfare": [
+      "NCERT Biology Class XII",
+      "Trueman’s Elementary Biology Vol. 2",
+      "Pradeep’s Biology"
+    ],
+    "Biotechnology and its Applications": [
+      "NCERT Biology Class XII",
+      "Trueman’s Elementary Biology Vol. 2",
+      "Biology at Your Fingertips - MTG"
+    ],
+    "Ecology and Environment": [
+      "NCERT Biology Class XII",
+      "Pradeep’s Biology",
+      "Trueman’s Elementary Biology Vol. 2"
+    ]
+  }
+}

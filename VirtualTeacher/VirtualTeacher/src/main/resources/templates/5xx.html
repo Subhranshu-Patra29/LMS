@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>404 Page</title>
+    <meta name="robots" content="noindex, follow" />
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="/assets/images/favicon.png">
+
+    <!-- CSS
+	============================================ -->
+    <link rel="stylesheet" href="../static/css/vendor/bootstrap.min.css" th:href="@{/css/vendor/bootstrap.min.css}">
+    <link rel="stylesheet" href="../static/css/vendor/slick.css" th:href="@{/css/vendor/slick.css}">
+    <link rel="stylesheet" href="../static/css/vendor/slick-theme.css" th:href="@{/css/vendor/slick-theme.css}">
+    <link rel="stylesheet" href="../static/css/plugins/sal.css" th:href="@{/css/plugins/sal.css}">
+    <link rel="stylesheet" href="../static/css/plugins/feather.css" th:href="@{/css/plugins/feather.css}">
+    <link rel="stylesheet" href="../static/css/plugins/fontawesome.min.css" th:href="@{/css/style.css}">
+    <link rel="stylesheet" href="../static/css/plugins/euclid-circulara.css" th:href="@{/css/plugins/euclid-circulara.css}">
+    <link rel="stylesheet" href="../static/css/plugins/swiper.css" th:href="@{/css/plugins/swiper.css}">
+    <link rel="stylesheet" href="../static/css/plugins/magnify.css" th:href="@{/css/plugins/magnify.css}">
+    <link rel="stylesheet" href="../static/css/plugins/odometer.css" th:href="@{/css/plugins/odometer.css}">
+    <link rel="stylesheet" href="../static/css/plugins/animation.css" th:href="@{/css/plugins/animation.css}">
+    <link rel="stylesheet" href="../static/css/plugins/bootstrap-select.min.css" th:href="@{/css/plugins/bootstrap-select.min.css}">
+    <link rel="stylesheet" href="../static/css/plugins/jquery-ui.css" th:href="@{/css/plugins/jquery-ui.css}">
+    <link rel="stylesheet" href="../static/css/plugins/magnigy-popup.min.css" th:href="@{/css/plugins/magnigy-popup.min.css}">
+    <link rel="stylesheet" href="../static/css/plugins/plyr.css" th:href="@{/css/plugins/plyr.css}">
+    <link rel="stylesheet" href="../static/css/style.css" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="rbt-error-area bg-gradient-11 rbt-section-gap">
+    <div class="error-area">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-10">
+                    <h1 class="title" th:text ="${statusCode}" >5xx!</h1>
+                    <h3 class="sub-title" th:text="${errorMessage}">Page not found</h3>
+                    <a class="rbt-btn btn-gradient icon-hover" href="index.html" th:href="@{/}">
+                        <span class="btn-text" >Back To Home</span>
+                        <span class="btn-icon"><i class="feather-arrow-right"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="rbt-separator-mid">
+    <div class="container">
+        <hr class="rbt-separator m-0">
+    </div>
+</div>
+<!-- Start Footer aera -->
+<footer class="rbt-footer footer-style-1 bg-color-white overflow-hidden">
+    <div class="footer-top">
+        <div class="container">
+            <div class="row g-5">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Start Copyright Area  -->
+    <div class="copyright-area copyright-style-1 ptb--20">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-12">
+                    <p class="rbt-link-hover text-center text-lg-start">Copyright © 2023 <a>Virtual-teacher.</a> All Rights Reserved</p>
+                </div>
+                <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-12 col-12">
+                    <ul class="copyright-link rbt-link-hover justify-content-center justify-content-lg-end mt_sm--10 mt_md--10">
+                        <li><a href="#">Terms of service</a></li>
+                        <li><a href="privacy-policy.html">Privacy policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Copyright Area  -->
+</footer>
+<!-- End Footer aera -->
+<div class="rbt-progress-parent">
+    <svg class="rbt-back-circle svg-inner" width="100%" height="100%" viewBox="-1 -1 102 102">
+        <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+    </svg>
+</div>
+
+<!-- JS
+============================================ -->
+<!-- Modernizer JS -->
+<script src="/static/js/vendor/modernizr.min.js"></script>
+<!-- jQuery JS -->
+<script src="/static/js/vendor/jquery.js"></script>
+<!-- Bootstrap JS -->
+<script src="/static/js/vendor/bootstrap.min.js"></script>
+<!-- sal.js -->
+<script src="/static/js/vendor/sal.js"></script>
+<script src="/static/js/vendor/swiper.js"></script>
+<script src="/static/js/vendor/magnify.min.js"></script>
+<script src="/static/js/vendor/jquery-appear.js"></script>
+<script src="/static/js/vendor/odometer.js"></script>
+<script src="/static/js/vendor/backtotop.js"></script>
+<script src="/static/js/vendor/isotop.js"></script>
+<script src="/static/js/vendor/imageloaded.js"></script>
+
+<script src="/static/js/vendor/wow.js"></script>
+<script src="/static/js/vendor/waypoint.min.js"></script>
+<script src="/static/js/vendor/easypie.js"></script>
+<script src="/static/js/vendor/text-type.js"></script>
+<script src="/static/js/vendor/jquery-one-page-nav.js"></script>
+<script src="/static/js/vendor/bootstrap-select.min.js"></script>
+<script src="/static/js/vendor/jquery-ui.js"></script>
+<script src="/static/js/vendor/magnify-popup.min.js"></script>
+<script src="/static/js/vendor/paralax-scroll.js"></script>
+<script src="/static/js/vendor/paralax.min.js"></script>
+<script src="/static/js/vendor/countdown.js"></script>
+<script src="/static/js/vendor/plyr.js"></script>
+<!-- Main JS -->
+<script src="/static/js/main.js"></script>
+</body>
+
+</html>

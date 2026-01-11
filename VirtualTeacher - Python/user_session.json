@@ -1,0 +1,9 @@
+{
+  "is_logged_in": true,
+  "userID": 1,
+  "username": "student1@example.com",
+  "fname": "Aarav",
+  "lname": "Mehta",
+  "exam": "NEET",
+  "class": "dropper"
+}
